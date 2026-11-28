@@ -1,10 +1,9 @@
 ---
 title: how i learned to stop worrying and love AI writing
-description: some thoughts on articulation
+description: and some thoughts on articulation
 publishDate: "2026-11-28"
 ---
 
-_(and some thoughts on articulation)_
 
 i've been wondering if a big part of why people are getting increasingly annoyed with AI-generated writing is that we're all just having to read the same two or three writers over and over again. like, GPT has a very particular voice, Claude has a very particular voice, and a lot of the other models out there seem to be little branches off of those two voices. and you go on the internet and someone's announcing their new job, someone else has written a piece about the passing of a loved one, someone has some thoughts on the future of software engineering, etc. and increasingly you're reading all these things in the same person's voice. it's all becoming so beige, and i think it's driving people a little mad.
 
