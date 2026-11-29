@@ -16,6 +16,5 @@ export const MENU_LINKS = [
 export const SOCIAL_LINKS = {
   github: "https://github.com/threepointone",
   twitter: "https://twitter.com/threepointone",
-  instagram: "https://www.instagram.com/threepointone/",
   linkedin: "https://www.linkedin.com/in/sunil-pai-a47732253/",
 };
